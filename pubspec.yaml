@@ -1,0 +1,36 @@
+name: swagger_parser_bug_demo
+description: Minimal demo of swagger_parser import bug
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  dio: ^5.8.0+1
+  retrofit: ^4.7.0
+  json_annotation: ^4.9.0
+  freezed_annotation: ^3.1.0
+
+dev_dependencies:
+  swagger_parser: ^1.27.0
+  build_runner: ^2.6.0
+  retrofit_generator: ^10.0.1
+  json_serializable: ^6.10.0
+  freezed: ^3.2.0
+
+swagger_parser:
+  schema_path: api.json
+  output_directory: lib/generated
+  language: dart
+  json_serializer: freezed
+  use_freezed3: true
+  extras_parameter_by_default: true
+  dio_options_parameter_by_default: true
+  root_client: true
+  root_client_name: TestApiClient
+  export_file: true
+  path_method_name: false
+  enums_to_json: true
+  enums_parent_prefix: true
+  mark_files_as_generated: true

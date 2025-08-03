@@ -1,0 +1,22 @@
+// coverage:ignore-file
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, unused_import
+
+import 'package:dio/dio.dart';
+import 'package:retrofit/retrofit.dart';
+
+import '../models/device.dart';
+
+part 'items2a3_client.g.dart';
+
+@RestApi()
+abstract class Items2a3Client {
+  factory Items2a3Client(Dio dio, {String? baseUrl}) = _Items2a3Client;
+
+  /// Get all items
+  @GET('/items/list')
+  Future<List<Device>> getItems({
+    @Extras() Map<String, dynamic>? extras,
+    @DioOptions() RequestOptions? options,
+  });
+}

@@ -5,7 +5,7 @@
 import 'package:dio/dio.dart';
 import 'package:retrofit/retrofit.dart';
 
-import '../models/device.dart';
+import '../models/item.dart';
 
 part 'items2a3_client.g.dart';
 
@@ -15,7 +15,7 @@ abstract class Items2a3Client {
 
   /// Get all items
   @GET('/items/list')
-  Future<List<Device>> getItems({
+  Future<List<Item>> getItems({
     @Extras() Map<String, dynamic>? extras,
     @DioOptions() RequestOptions? options,
   });

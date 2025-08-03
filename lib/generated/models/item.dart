@@ -4,16 +4,16 @@
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
-part 'device.freezed.dart';
-part 'device.g.dart';
+part 'item.freezed.dart';
+part 'item.g.dart';
 
 @Freezed()
-abstract class Device with _$Device {
-  const factory Device({
+abstract class Item with _$Item {
+  const factory Item({
     String? id,
     String? name,
     String? type,
-  }) = _Device;
+  }) = _Item;
   
-  factory Device.fromJson(Map<String, Object?> json) => _$DeviceFromJson(json);
+  factory Item.fromJson(Map<String, Object?> json) => _$ItemFromJson(json);
 }

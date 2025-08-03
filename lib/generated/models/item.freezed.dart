@@ -3,7 +3,7 @@
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
-part of 'device.dart';
+part of 'item.dart';
 
 // **************************************************************************
 // FreezedGenerator
@@ -13,22 +13,22 @@ part of 'device.dart';
 T _$identity<T>(T value) => value;
 
 /// @nodoc
-mixin _$Device {
+mixin _$Item {
 
  String? get id; String? get name; String? get type;
-/// Create a copy of Device
+/// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
-$DeviceCopyWith<Device> get copyWith => _$DeviceCopyWithImpl<Device>(this as Device, _$identity);
+$ItemCopyWith<Item> get copyWith => _$ItemCopyWithImpl<Item>(this as Item, _$identity);
 
-  /// Serializes this Device to a JSON map.
+  /// Serializes this Item to a JSON map.
   Map<String, dynamic> toJson();
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Device&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Item&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -37,15 +37,15 @@ int get hashCode => Object.hash(runtimeType,id,name,type);
 
 @override
 String toString() {
-  return 'Device(id: $id, name: $name, type: $type)';
+  return 'Item(id: $id, name: $name, type: $type)';
 }
 
 
 }
 
 /// @nodoc
-abstract mixin class $DeviceCopyWith<$Res>  {
-  factory $DeviceCopyWith(Device value, $Res Function(Device) _then) = _$DeviceCopyWithImpl;
+abstract mixin class $ItemCopyWith<$Res>  {
+  factory $ItemCopyWith(Item value, $Res Function(Item) _then) = _$ItemCopyWithImpl;
 @useResult
 $Res call({
  String? id, String? name, String? type
@@ -56,14 +56,14 @@ $Res call({
 
 }
 /// @nodoc
-class _$DeviceCopyWithImpl<$Res>
-    implements $DeviceCopyWith<$Res> {
-  _$DeviceCopyWithImpl(this._self, this._then);
+class _$ItemCopyWithImpl<$Res>
+    implements $ItemCopyWith<$Res> {
+  _$ItemCopyWithImpl(this._self, this._then);
 
-  final Device _self;
-  final $Res Function(Device) _then;
+  final Item _self;
+  final $Res Function(Item) _then;
 
-/// Create a copy of Device
+/// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = freezed,Object? name = freezed,Object? type = freezed,}) {
   return _then(_self.copyWith(
@@ -77,8 +77,8 @@ as String?,
 }
 
 
-/// Adds pattern-matching-related methods to [Device].
-extension DevicePatterns on Device {
+/// Adds pattern-matching-related methods to [Item].
+extension ItemPatterns on Item {
 /// A variant of `map` that fallback to returning `orElse`.
 ///
 /// It is equivalent to doing:
@@ -91,10 +91,10 @@ extension DevicePatterns on Device {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Device value)?  $default,{required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Item value)?  $default,{required TResult orElse(),}){
 final _that = this;
 switch (_that) {
-case _Device() when $default != null:
+case _Item() when $default != null:
 return $default(_that);case _:
   return orElse();
 
@@ -113,10 +113,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Device value)  $default,){
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Item value)  $default,){
 final _that = this;
 switch (_that) {
-case _Device():
+case _Item():
 return $default(_that);case _:
   throw StateError('Unexpected subclass');
 
@@ -134,10 +134,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Device value)?  $default,){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Item value)?  $default,){
 final _that = this;
 switch (_that) {
-case _Device() when $default != null:
+case _Item() when $default != null:
 return $default(_that);case _:
   return null;
 
@@ -157,7 +157,7 @@ return $default(_that);case _:
 
 @optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? id,  String? name,  String? type)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
-case _Device() when $default != null:
+case _Item() when $default != null:
 return $default(_that.id,_that.name,_that.type);case _:
   return orElse();
 
@@ -178,7 +178,7 @@ return $default(_that.id,_that.name,_that.type);case _:
 
 @optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? id,  String? name,  String? type)  $default,) {final _that = this;
 switch (_that) {
-case _Device():
+case _Item():
 return $default(_that.id,_that.name,_that.type);case _:
   throw StateError('Unexpected subclass');
 
@@ -198,7 +198,7 @@ return $default(_that.id,_that.name,_that.type);case _:
 
 @optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? id,  String? name,  String? type)?  $default,) {final _that = this;
 switch (_that) {
-case _Device() when $default != null:
+case _Item() when $default != null:
 return $default(_that.id,_that.name,_that.type);case _:
   return null;
 
@@ -210,28 +210,28 @@ return $default(_that.id,_that.name,_that.type);case _:
 /// @nodoc
 @JsonSerializable()
 
-class _Device implements Device {
-  const _Device({this.id, this.name, this.type});
-  factory _Device.fromJson(Map<String, dynamic> json) => _$DeviceFromJson(json);
+class _Item implements Item {
+  const _Item({this.id, this.name, this.type});
+  factory _Item.fromJson(Map<String, dynamic> json) => _$ItemFromJson(json);
 
 @override final  String? id;
 @override final  String? name;
 @override final  String? type;
 
-/// Create a copy of Device
+/// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @override @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
-_$DeviceCopyWith<_Device> get copyWith => __$DeviceCopyWithImpl<_Device>(this, _$identity);
+_$ItemCopyWith<_Item> get copyWith => __$ItemCopyWithImpl<_Item>(this, _$identity);
 
 @override
 Map<String, dynamic> toJson() {
-  return _$DeviceToJson(this, );
+  return _$ItemToJson(this, );
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Device&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Item&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -240,15 +240,15 @@ int get hashCode => Object.hash(runtimeType,id,name,type);
 
 @override
 String toString() {
-  return 'Device(id: $id, name: $name, type: $type)';
+  return 'Item(id: $id, name: $name, type: $type)';
 }
 
 
 }
 
 /// @nodoc
-abstract mixin class _$DeviceCopyWith<$Res> implements $DeviceCopyWith<$Res> {
-  factory _$DeviceCopyWith(_Device value, $Res Function(_Device) _then) = __$DeviceCopyWithImpl;
+abstract mixin class _$ItemCopyWith<$Res> implements $ItemCopyWith<$Res> {
+  factory _$ItemCopyWith(_Item value, $Res Function(_Item) _then) = __$ItemCopyWithImpl;
 @override @useResult
 $Res call({
  String? id, String? name, String? type
@@ -259,17 +259,17 @@ $Res call({
 
 }
 /// @nodoc
-class __$DeviceCopyWithImpl<$Res>
-    implements _$DeviceCopyWith<$Res> {
-  __$DeviceCopyWithImpl(this._self, this._then);
+class __$ItemCopyWithImpl<$Res>
+    implements _$ItemCopyWith<$Res> {
+  __$ItemCopyWithImpl(this._self, this._then);
 
-  final _Device _self;
-  final $Res Function(_Device) _then;
+  final _Item _self;
+  final $Res Function(_Item) _then;
 
-/// Create a copy of Device
+/// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @override @pragma('vm:prefer-inline') $Res call({Object? id = freezed,Object? name = freezed,Object? type = freezed,}) {
-  return _then(_Device(
+  return _then(_Item(
 id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable

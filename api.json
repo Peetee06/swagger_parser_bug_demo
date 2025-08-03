@@ -23,7 +23,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Device"
+                    "$ref": "#/components/schemas/Item"
                   }
                 }
               }
@@ -35,7 +35,7 @@
   },
   "components": {
     "schemas": {
-      "Device": {
+      "Item": {
         "type": "object",
         "properties": {
           "id": {

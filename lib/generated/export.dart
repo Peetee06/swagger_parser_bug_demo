@@ -5,7 +5,7 @@
 // Clients
 export 'items_2a3/items_2a3_client.dart';
 // Data classes
-export 'models/device.dart';
+export 'models/item.dart';
 // Root client
 export 'test_api_client.dart';
 
